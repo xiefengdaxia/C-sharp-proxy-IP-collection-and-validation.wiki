@@ -1,12 +1,12 @@
 > Welcome to the C-sharp-proxy-IP-collection-and-validation wiki!
 # 抓代理ip逻辑:
 手动采集一些代理ip的网站的如下相关信息保存到sqlite数据库
-1. gs.Url = "http://www.004388.com/ip/index_";//网址
-1. gs.Url_plus = ".html";//网址后缀
-1. gs.Xpath = "//td[@class='info_list']";//xpath，ip信息所在的xpath路径
-1. gs.Start = 2;//起始页
-1. gs.End = 544;//尾页
-1. gs.TxtName = "438ip";//保存的txt名字
+* gs.Url = "http://www.004388.com/ip/index_";//网址
+* gs.Url_plus = ".html";//网址后缀
+* gs.Xpath = "//td[@class='info_list']";//xpath，ip信息所在的xpath路径
+* gs.Start = 2;//起始页
+* gs.End = 544;//尾页
+* gs.TxtName = "438ip";//保存的txt名字
 读取sqlite数据库的内容创建线程发起http请求获取html源码，使用解析利器HtmlAgilityPack根据xpath获取到ip地址和端口号
 并且保存到各个txt文件
 # 读取txt代码逻辑：
